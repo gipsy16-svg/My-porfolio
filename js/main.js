@@ -15,6 +15,7 @@ const PROJECTS = [
     title: "Calape Flood Watch",
     desc: "Flood monitoring and alert system for Calape, Bohol — web platform with companion mobile app.",
     icon: "fa-cloud-showers-heavy",
+    image: "assets/projects/calape-flood-watch.png",
     links: {
       live: "https://www.calapefloodwatch.xyz/",
       code: "https://github.com/gipsy16-svg/Calape-flood-watch"
@@ -25,6 +26,7 @@ const PROJECTS = [
     title: "Inventory Management System",
     desc: "Web-based POS and inventory management system for retail/restaurant (collaborator).",
     icon: "fa-boxes-stacked",
+    image: "assets/projects/inventory-management-system.png",
     links: {
       live: "https://ukay-ukay-inventory-management.vercel.app/",
       code: "https://github.com/gipsy16-svg/inventory-management-system-restaurant-retail"
@@ -35,6 +37,7 @@ const PROJECTS = [
     title: "Parking Lot System",
     desc: "Web app for managing parking slots, vehicle entries and exits.",
     icon: "fa-square-parking",
+    image: "assets/projects/parking-lot-system.png",
     links: {
       live: "https://parking-lot-system-sfu6.vercel.app/",
       code: "https://github.com/gipsy16-svg/parking_lot_system"
@@ -256,9 +259,12 @@ function createProjectCard(p) {
   const codeLink = p.links && p.links.code
     ? `<a href="${p.links.code}" target="_blank"><i class="fa-brands fa-github"></i> Source Code</a>`
     : "";
+  const thumbMedia = p.image
+    ? `<img src="${p.image}" alt="${p.title}" loading="lazy" />`
+    : `<i class="fa-solid ${p.icon}"></i>`;
   card.innerHTML = `
     <div class="project-card__thumb">
-      <i class="fa-solid ${p.icon}"></i>
+      ${thumbMedia}
       ${thumbBtn}
     </div>
     <div class="project-card__body">
