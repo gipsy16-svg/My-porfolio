@@ -879,8 +879,8 @@ img { max-width: 100%; display: block; }
   .hero__badge { order: 1; justify-self: start; }
   .hero__title { order: 2; }
   .hero__typing { order: 3; }
-  .hero__code { order: 4; }
-  .hero__desc { order: 5; margin-left: 0; margin-right: 0; }
+  .hero__code { order: 5; }
+  .hero__desc { order: 4; margin-left: 0; margin-right: 0; }
   .hero__cta { order: 6; }
   .hero__socials { order: 7; }
   .hero__cta, .hero__socials { justify-content: flex-start; }
