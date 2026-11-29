@@ -876,7 +876,7 @@ img { max-width: 100%; display: block; }
 @media (max-width: 1024px) {
   .hero { grid-template-columns: 1fr; text-align: left; }
   .hero__content { display: contents; }
-  .hero__badge { order: 1; }
+  .hero__badge { order: 1; justify-self: start; }
   .hero__title { order: 2; }
   .hero__typing { order: 3; }
   .hero__code { order: 4; }
